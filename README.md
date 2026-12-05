@@ -18,6 +18,27 @@ DocuMind AI is a full-stack retrieval-augmented generation (RAG) application tha
 - Multi-document comparison with per-document retrieval coverage (not a guarantee of relevance).
 - Evaluation dashboard displaying measured retrieval and generation benchmark results.
 
+## Application Preview
+
+### Chat Workspace
+![Workspace](docs/screenshots/01_workspace.jpeg)
+
+### Context-Aware Conversations
+![Conversation](docs/screenshots/02_conversation.jpeg)
+
+### Interactive Citations
+![Citations](docs/screenshots/03_citations.jpeg)
+
+### Document Library
+![Document Library](docs/screenshots/04_document_library.jpeg)
+
+### Multi-Document Comparison
+![Comparison](docs/screenshots/05_comparison.jpeg)
+
+### Evaluation Dashboard
+![Evaluation](docs/screenshots/06_evaluation.jpeg)
+
+
 ## System architecture
 
 ```mermaid
