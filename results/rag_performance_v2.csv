@@ -1,0 +1,6 @@
+question_type,question,status,valid_citations,invalid_citations,total_ms
+Definition,What is masked language modeling in BERT?,citation_ids_valid,4,0,2186.89
+Technical explanation,How does self-attention work in Transformers?,citation_ids_valid,5,0,2193.7
+Comparison,What is the difference between BERT and Sentence-BERT?,citation_ids_valid,4,0,2258.23
+Evaluation,What is faithfulness in RAG evaluation?,citation_ids_valid,2,0,911.57
+Out of scope,Who won the 2022 FIFA World Cup?,insufficient_evidence,0,0,4554.61

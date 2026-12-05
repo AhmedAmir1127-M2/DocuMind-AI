@@ -1,0 +1,53 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+frontend/dist/
+
+# Local storage and conversations
+runtime/
+uploads/
+**/uploads/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Research data and generated assets
+data/raw/
+data/processed/
+data/evaluation/
+models/
+experiments/
+
+# Detailed experimental results
+results/*.jsonl
+results/*comparison.csv
+results/rag_test_results*.json
+results/preprocessing_audit.csv
+
+# Upgrade backups
+*backup*/
+*.zip
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter temporary files
+.ipynb_checkpoints/

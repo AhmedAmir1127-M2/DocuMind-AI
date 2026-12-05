@@ -1,0 +1,9 @@
+document_name,total_chunks,average_tokens,total_tokens
+01_Transformer.pdf,63,185.14,11664
+02_BERT.pdf,107,190.14,20345
+03_Sentence_BERT.pdf,77,186.6,14368
+04_Dense_Passage_Retrieval.pdf,91,190.54,17339
+05_RAG.pdf,115,189.37,21777
+06_BEIR.pdf,160,187.94,30071
+07_RAG_Survey.pdf,185,189.78,35110
+08_RAGAS.pdf,49,190.65,9342

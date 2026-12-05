@@ -1,0 +1,17 @@
+query,method,average_latency_ms
+How does retrieval augmented generation work?,FAISS,73.91604640001788
+How does retrieval augmented generation work?,BM25,20.420038600013868
+What is masked language modeling in BERT?,FAISS,83.53956079995442
+What is masked language modeling in BERT?,BM25,7.676800199988065
+How can sentences be represented numerically?,FAISS,24.728314199956003
+How can sentences be represented numerically?,BM25,6.754904200033707
+What metrics are used to evaluate retrieval systems?,FAISS,27.274132999946232
+What metrics are used to evaluate retrieval systems?,BM25,8.901914199987004
+How does self-attention work in Transformers?,FAISS,28.364952799984167
+How does self-attention work in Transformers?,BM25,6.8360520000169345
+What is dense passage retrieval?,FAISS,25.19783620000453
+What is dense passage retrieval?,BM25,5.803921600045214
+How can hallucinations in language models be reduced?,FAISS,28.54412720007531
+How can hallucinations in language models be reduced?,BM25,5.107450199966479
+What is faithfulness in RAG evaluation?,FAISS,16.74745200007237
+What is faithfulness in RAG evaluation?,BM25,4.424911399928533

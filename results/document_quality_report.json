@@ -1,0 +1,13 @@
+{
+    "project": "DocuMind AI",
+    "total_documents": 8,
+    "total_pages": 127,
+    "total_words": 75157,
+    "total_characters": 511751,
+    "duplicate_documents": 0,
+    "processing_errors": [],
+    "extraction_status": {
+        "Extracted": 127
+    },
+    "created_at": "2026-12-04T17:52:34.473601"
+}

@@ -1,0 +1,9 @@
+document_name,V2_words,V3_words,word_difference
+01_Transformer.pdf,6291,5263,-1028
+02_BERT.pdf,8176,8176,0
+03_Sentence_BERT.pdf,4857,4857,0
+04_Dense_Passage_Retrieval.pdf,6251,6251,0
+05_RAG.pdf,5781,7233,1452
+06_BEIR.pdf,5827,10083,4256
+07_RAG_Survey.pdf,10170,10170,0
+08_RAGAS.pdf,3354,3354,0

@@ -1,0 +1,33 @@
+method,query,hit_at_1,hit_at_3,hit_at_5,reciprocal_rank
+BM25,How does retrieval augmented generation work?,1,1,1,1.0
+BM25,What is masked language modeling in BERT?,1,1,1,1.0
+BM25,How can sentences be represented numerically?,1,1,1,1.0
+BM25,What metrics are used to evaluate retrieval systems?,1,1,1,1.0
+BM25,How does self-attention work in Transformers?,0,1,1,0.5
+BM25,What is dense passage retrieval?,1,1,1,1.0
+BM25,How can hallucinations in language models be reduced?,1,1,1,1.0
+BM25,What is faithfulness in RAG evaluation?,1,1,1,1.0
+FAISS,How does retrieval augmented generation work?,1,1,1,1.0
+FAISS,What is masked language modeling in BERT?,1,1,1,1.0
+FAISS,How can sentences be represented numerically?,0,1,1,0.5
+FAISS,What metrics are used to evaluate retrieval systems?,1,1,1,1.0
+FAISS,How does self-attention work in Transformers?,1,1,1,1.0
+FAISS,What is dense passage retrieval?,1,1,1,1.0
+FAISS,How can hallucinations in language models be reduced?,0,1,1,0.5
+FAISS,What is faithfulness in RAG evaluation?,0,0,0,0.0
+Hybrid,How does retrieval augmented generation work?,1,1,1,1.0
+Hybrid,What is masked language modeling in BERT?,1,1,1,1.0
+Hybrid,How can sentences be represented numerically?,1,1,1,1.0
+Hybrid,What metrics are used to evaluate retrieval systems?,1,1,1,1.0
+Hybrid,How does self-attention work in Transformers?,1,1,1,1.0
+Hybrid,What is dense passage retrieval?,1,1,1,1.0
+Hybrid,How can hallucinations in language models be reduced?,1,1,1,1.0
+Hybrid,What is faithfulness in RAG evaluation?,0,1,1,0.5
+Advanced,How does retrieval augmented generation work?,1,1,1,1.0
+Advanced,What is masked language modeling in BERT?,1,1,1,1.0
+Advanced,How can sentences be represented numerically?,0,0,1,0.2
+Advanced,What metrics are used to evaluate retrieval systems?,1,1,1,1.0
+Advanced,How does self-attention work in Transformers?,1,1,1,1.0
+Advanced,What is dense passage retrieval?,1,1,1,1.0
+Advanced,How can hallucinations in language models be reduced?,1,1,1,1.0
+Advanced,What is faithfulness in RAG evaluation?,1,1,1,1.0

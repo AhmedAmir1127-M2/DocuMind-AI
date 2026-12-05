@@ -1,0 +1,12 @@
+services:
+  documind:
+    build: .
+    env_file: .env
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - documind_data:/app/runtime
+      - hf_cache:/root/.cache/huggingface
+volumes:
+  documind_data:
+  hf_cache:

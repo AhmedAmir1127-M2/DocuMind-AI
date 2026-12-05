@@ -1,0 +1,3 @@
+top_k,Responses,Average_Response_ms,Average_Prompt_Tokens,Average_Completion_Tokens,Invalid_Citations,Truncated_Responses,Citation_ID_Pass_Rate,False_Abstention_Rate,Expected_Unanswerable_Count,Abstention_Rate
+5,20,8567.99,1336.7,461.5,0,0,0.8333,0.0,2,1.0
+10,20,15385.72,2341.95,459.0,0,0,0.8889,0.0,2,1.0

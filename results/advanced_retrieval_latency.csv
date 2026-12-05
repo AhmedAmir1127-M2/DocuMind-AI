@@ -1,0 +1,33 @@
+query,method,latency_ms
+How does retrieval augmented generation work?,BM25,6.982705999992807
+How does retrieval augmented generation work?,FAISS,26.14292933329428
+How does retrieval augmented generation work?,Hybrid,50.28063899999324
+How does retrieval augmented generation work?,Advanced,1757.848142333387
+What is masked language modeling in BERT?,BM25,4.818389999930635
+What is masked language modeling in BERT?,FAISS,17.75279233326425
+What is masked language modeling in BERT?,Hybrid,34.01855700000548
+What is masked language modeling in BERT?,Advanced,2371.054633666669
+How can sentences be represented numerically?,BM25,4.670589666602609
+How can sentences be represented numerically?,FAISS,19.25047766674955
+How can sentences be represented numerically?,Hybrid,31.63348499992935
+How can sentences be represented numerically?,Advanced,1774.5971436667485
+What metrics are used to evaluate retrieval systems?,BM25,5.111558333358819
+What metrics are used to evaluate retrieval systems?,FAISS,21.22782066673305
+What metrics are used to evaluate retrieval systems?,Hybrid,29.52619166664287
+What metrics are used to evaluate retrieval systems?,Advanced,2322.6461820000472
+How does self-attention work in Transformers?,BM25,4.738525666653004
+How does self-attention work in Transformers?,FAISS,18.091550999997708
+How does self-attention work in Transformers?,Hybrid,32.188458333318216
+How does self-attention work in Transformers?,Advanced,1791.8042696667271
+What is dense passage retrieval?,BM25,6.302222666666542
+What is dense passage retrieval?,FAISS,28.853765666629744
+What is dense passage retrieval?,Hybrid,39.33163299999857
+What is dense passage retrieval?,Advanced,1954.8315479999019
+How can hallucinations in language models be reduced?,BM25,5.107361000076101
+How can hallucinations in language models be reduced?,FAISS,19.140495666609542
+How can hallucinations in language models be reduced?,Hybrid,30.82978766663776
+How can hallucinations in language models be reduced?,Advanced,2145.546208666777
+What is faithfulness in RAG evaluation?,BM25,7.09871200009123
+What is faithfulness in RAG evaluation?,FAISS,25.731663666647364
+What is faithfulness in RAG evaluation?,Hybrid,41.16711899996517
+What is faithfulness in RAG evaluation?,Advanced,1803.1179479999082
